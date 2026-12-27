@@ -1,0 +1,20 @@
+{
+  "name": "Profit Shield",
+  "browserTitle": "Profit Shield",
+  "shortName": "PS",
+  "tagline": "Share Market Institute",
+  "description": "Profit Shield is a stock market education institute in Nagpur offering structured intraday learning, stock-selection logic, technical analysis and five setups created by trainer Ram Wadgaonkar.",
+  "city": "Nagpur",
+  "state": "Maharashtra",
+  "country": "India",
+  "address": "Golibar Chowk, Nagpur, Maharashtra 440018",
+  "phone": "9370980349,7249327998",
+  "email": "profitshield8593@gmail.com",
+  "whatsapp": "9370980349",
+  "mapUrl": "",
+  "mapEmbedUrl": "",
+  "openingHours": "",
+  "logo": "/assets/shield-logo.png",
+  "social": [],
+  "disclaimer": "Live demonstrations involve real-money market risk. Backtested strategies do not assure future results. Education only; no personalized investment advice or guaranteed profits."
+}

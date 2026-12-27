@@ -1,0 +1,12 @@
+{
+  "primary": [
+    { "label": "Home", "href": "/" },
+    { "label": "About Us", "href": "/about" },
+    { "label": "Courses", "href": "/courses" },
+    { "label": "Testimonials", "href": "/testimonials" },
+    { "label": "Gallery", "href": "/gallery" },
+    { "label": "Blog", "href": "/blog" },
+    { "label": "Contact Us", "href": "/contact" }
+  ],
+  "cta": { "label": "Enquire Now", "href": "/contact" }
+}

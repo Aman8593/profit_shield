@@ -1,0 +1,48 @@
+[
+  {
+    "id":"stock-market-foundation","slug":"stock-market-foundation","title":"Stock Market Foundation","subtitle":"Build a clear understanding of the Indian stock market",
+    "category":"Market Fundamentals","level":"Beginner",
+    "description":"A structured introduction to financial markets, market participants, trading accounts, equity basics and responsible learning.",
+    "audience":["Beginner learners","Students","Working professionals"],"prerequisites":["No prior market experience is assumed"],"duration":null,"fees":null,"deliveryMode":["Classroom or online format to be confirmed"],"featured":true,"needsOwnerReview":true,"published":true,
+    "learningOutcomes":["Understand financial market structure","Identify common market terminology","Learn how equity transactions work","Recognise the importance of risk awareness"],
+    "highlights":["Beginner-friendly modules","Market terminology","Concept-focused learning"],
+    "modules":[
+      {"title":"Introduction to Financial Markets","topics":["Indian financial system","Role of market participants","Investment and trading concepts"]},
+      {"title":"Indian Stock Market Structure","topics":["NSE and BSE","Primary and secondary markets","Market segments"]},
+      {"title":"Accounts and Orders","topics":["Demat and trading accounts","Order types","Settlement basics"]},
+      {"title":"Equity Market Fundamentals","topics":["Market terminology","Price discovery","Basic risk concepts"]}
+    ],
+    "faqs":[{"question":"Do I need prior experience?","answer":"This course is designed as a beginner-oriented introduction. Final prerequisites should be confirmed with the institute."},{"question":"Is this course investment advice?","answer":"No. It provides educational concepts and does not provide personalised investment recommendations."}],
+    "seo":{"title":"Stock Market Foundation Course in Nagpur | Profit Shield","description":"Learn stock market fundamentals in Nagpur with a structured, beginner-friendly educational approach.","keywords":["stock market course for beginners","stock market foundation course Nagpur"]}
+  },
+  {
+    "id":"technical-analysis","slug":"technical-analysis","title":"Technical Analysis","subtitle":"Understand price action and chart-based market analysis",
+    "category":"Technical Analysis","level":"Intermediate","description":"Study charts, trends, indicators and price action concepts to build an analytical market-learning framework.",
+    "audience":["Learners with market basics","Aspiring technical analysis students"],"prerequisites":["Basic stock market understanding"],"duration":null,"fees":null,"deliveryMode":["Classroom or online format to be confirmed"],"featured":true,"needsOwnerReview":true,"published":true,
+    "learningOutcomes":["Read common chart types","Understand trends and chart patterns","Use indicators as learning tools","Filter stocks using intraday selection logic","Understand five setups created by Ram Wadgaonkar"],
+    "highlights":["Candlestick and chart concepts","Support and resistance","Indicators and volume","Intraday stock selection","Five trainer-created setups"],
+    "modules":[{"title":"Charts and Candlesticks","topics":["Understanding charts","Candlestick basics","Timeframes"]},{"title":"Trends and Price Action","topics":["Support and resistance","Trendlines","Chart patterns","Breakout concepts"]},{"title":"Indicators","topics":["Moving averages","RSI","MACD","Volume analysis"]},{"title":"Intraday Stock Selection","topics":["Shortlisting logic","Liquidity and movement filters","Volume study","Avoiding unsuitable stocks"]},{"title":"Practical Setup Analysis","topics":["Five setups by Ram Wadgaonkar","Setup confirmation","Entry and invalidation","Risk-reward concepts","Trading journal awareness"]}],
+    "faqs":[{"question":"Does technical analysis guarantee profitable trades?","answer":"No. Technical analysis is an educational decision-support framework and cannot guarantee market outcomes."},{"question":"Do I need coding skills?","answer":"No coding is mentioned in the starter syllabus."}],
+    "seo":{"title":"Technical Analysis Course in Nagpur | Profit Shield","description":"Explore technical analysis education in Nagpur covering charts, candlesticks, indicators, trends and risk awareness.","keywords":["technical analysis course in Nagpur","technical analysis classes Nagpur"]}
+  },
+  {
+    "id":"futures-and-options","slug":"futures-and-options","title":"Futures and Options","subtitle":"Understand derivatives concepts and risk",
+    "category":"Derivatives","level":"Advanced","description":"Explore futures and options fundamentals, contract mechanics, Greeks, option chains and responsible risk awareness.",
+    "audience":["Learners with market fundamentals","Students interested in derivatives education"],"prerequisites":["Basic stock market and market terminology knowledge"],"duration":null,"fees":null,"deliveryMode":["Classroom or online format to be confirmed"],"featured":true,"needsOwnerReview":true,"published":true,
+    "learningOutcomes":["Understand derivative contracts","Distinguish calls and puts","Read basic option-chain concepts","Recognise substantial derivatives risk"],
+    "highlights":["Futures and options concepts","Option Greeks","Option chain education","Risk management"],
+    "modules":[{"title":"Derivatives Fundamentals","topics":["Forward and futures concepts","Contract specifications","Settlement concepts"]},{"title":"Options Basics","topics":["Calls and puts","Strike prices","Premium and expiry"]},{"title":"Option Analysis","topics":["Option Greeks","Open interest","Volume","Option chain"]},{"title":"Risk Awareness","topics":["Position sizing","Risk-reward concepts","Expiry risk","Basic strategy concepts"]}],
+    "faqs":[{"question":"Are options suitable for every learner?","answer":"Derivatives involve substantial risk and are not suitable for all investors. Learners should understand the concepts and risks before participating in markets."}],
+    "seo":{"title":"Futures and Options Classes in Nagpur | Profit Shield","description":"Study futures and options concepts, option chains and derivatives risk through structured market education.","keywords":["futures and options classes in Nagpur","options trading course in Nagpur"]}
+  },
+  {
+    "id":"intraday-trading","slug":"intraday-trading","title":"Intraday Trading","subtitle":"Learn stock selection, market setups and disciplined intraday planning",
+    "category":"Intraday Trading","level":"Advanced","description":"Learn the core logic behind intraday stock selection, market study and trade planning. Study five backtested setups created by trainer Ram Wadgaonkar, and practise disciplined execution using real-market examples.",
+    "audience":["Learners with technical analysis fundamentals","Students interested in intraday trading"],"prerequisites":["Technical and market terminology knowledge"],"duration":null,"fees":null,"deliveryMode":["Classroom or online format to be confirmed"],"featured":true,"needsOwnerReview":true,"published":true,
+    "learningOutcomes":["Use the Profit Shield stock-selection logic","Shortlist potential intraday stocks","Understand five setup structures","Plan entry, stop-loss and risk-reward","Maintain discipline through intraday trade reviews"],
+    "highlights":["Intraday stock selection logic","Five setups created by Ram Wadgaonkar","Live setup walkthroughs","Risk and trade planning","One-week post-course live sessions"],
+    "modules":[{"title":"Intraday Stock Selection","topics":["Shortlisting criteria","Liquidity and price movement","Volume and relative strength","Avoiding unsuitable stocks"]},{"title":"Market Preparation","topics":["Pre-market study","Market structure","Key levels","Trading watchlist"]},{"title":"Five Intraday Setups","topics":["Setup logic by Ram Wadgaonkar","Entry concepts","Confirmation filters","Trade invalidation","Backtesting observations"]},{"title":"Risk Control","topics":["Position sizing","Stop-loss concepts","Risk-reward ratio","Trade journal"]},{"title":"Live Market Learning","topics":["Live setup walkthrough","Instructor-led real-money trade demonstration","Post-course one-week sessions","Trade review and discipline"]}],
+    "faqs":[{"question":"What is the stock-selection logic?","answer":"Profit Shield teaches a structured approach to filter and shortlist stocks using market-relevant criteria. It is an educational framework and does not guarantee a winning trade."},{"question":"How many setups are taught?","answer":"The course covers five intraday setups created by trainer Ram Wadgaonkar. The exact strategies and confirmation rules must be explained by the institute in class."},{"question":"Does this course guarantee trading profits?","answer":"No. Trading involves risk and no course or backtested strategy can guarantee profits."}],
+    "seo":{"title":"Intraday Trading Classes in Nagpur | Profit Shield","description":"Learn intraday stock selection, five market setups and disciplined trade planning at Profit Shield in Nagpur.","keywords":["intraday trading classes in Nagpur","intraday trading course Nagpur","stock selection for intraday trading"]}
+  }
+]

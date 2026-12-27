@@ -1,0 +1,19 @@
+[
+  {
+    "name": "Ram Wadgaonkar",
+    "designation": "Trainer",
+    "experience": "More than 10 years",
+    "photo": "/assets/trainer.jpeg",
+    "biography": [
+      "Ram Wadgaonkar is the trainer at Profit Shield, bringing more than 10 years of experience to his work with learners. His teaching focuses on making the Indian stock market easier to understand through structured concepts, clear analysis and practical market study.",
+      "His course material covers intraday stock-selection logic, technical analysis and five setups he has created and backtested. Through guided market studies and live setup walkthroughs, Ram helps learners understand how to approach market analysis while emphasizing discipline and risk awareness. Trading involves risk, and no setup can guarantee profits."
+    ],
+    "expertise": [
+      "Intraday stock-selection logic",
+      "Technical analysis and chart study",
+      "Five setups created and backtested",
+      "Live market study and setup walkthroughs",
+      "Risk awareness and disciplined learning"
+    ]
+  }
+]

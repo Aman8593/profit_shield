@@ -1,0 +1,8 @@
+{
+  "intro":{"eyebrow":"About Profit Shield","title":"Focused stock market education for Nagpur learners","description":"Profit Shield is being developed as a professional financial education institute serving learners who want a structured way to understand the Indian stock market."},
+  "story":{"title":"Our approach","paragraphs":["Profit Shield makes financial concepts clear, structured and accessible.","Our learning approach combines instructor-led market study with practical chart analysis, disciplined learning and risk awareness."]},
+  "vision":{"title":"Our vision","text":"To make practical stock market education clear, responsible and accessible."},
+  "mission":{"title":"Our mission","text":"To help learners build market knowledge through structured concepts, analysis frameworks and strong risk awareness."},
+  "philosophy":{"title":"Teaching philosophy","items":["Start with clear fundamentals","Explain concepts without unnecessary complexity","Encourage questions and disciplined study","Teach risk awareness alongside market concepts","Avoid guarantees and predictions"]},
+  "cta":{"title":"Learn with clarity","description":"Enquire to understand the course options and availability.","label":"Contact Profit Shield","href":"/contact"}
+}
