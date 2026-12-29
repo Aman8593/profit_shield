@@ -17,6 +17,9 @@ export const metadata: Metadata = {
   title: site.browserTitle,
   description: seo.home.description,
   keywords: seo.home.keywords,
+  verification: {
+    google: "Cprv7S4O1rKq-XzzlMvwsd1wCQgwnxPqQXO0LeI6cB0",
+  },
   icons: { icon: site.logo, apple: site.logo },
   openGraph: {
     title: seo.home.title,
